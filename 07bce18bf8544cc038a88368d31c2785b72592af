@@ -1,0 +1,21 @@
+{
+  "base": "a955ced8ccb6109dbc9925d06efc2153fb076afa",
+  "head": "07bce18bf8544cc038a88368d31c2785b72592af",
+  "pr_text_lines": 270,
+  "large_commits": [
+    {
+      "sha": "07bce18bf8544cc038a88368d31c2785b72592af",
+      "text_lines": 270
+    }
+  ],
+  "coverage_complete": true,
+  "unmeasured_commits": [],
+  "required": true,
+  "status": "complete",
+  "diff_hash": "dc92cfb4b6fe8d81a1ebbc785ad2aa97e9267564bffd51364daf0dd9692069e8",
+  "answer_digest": "f7b45bfb37e6e46680e1180682f64db5b8a1821b73d7e67d30d81125686bf8cf",
+  "review_fingerprint": "42a1f7d993bb28def814d502e5e3b6d9a5f7a89f1f2d3184d8c13db5fbfdc241",
+  "schema_version": 1,
+  "change_id": "I2a2020275f5be5c8345f6990d881ff69036dec0a",
+  "workbench_started": true
+}
